@@ -1,0 +1,27 @@
+{
+  "name": "festivos-colombia",
+  "version": "1.0.0",
+  "description": "API REST para validar festivos en Colombia con arquitectura por capas",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node scripts/seedFestivos.js"
+  },
+  "keywords": [
+    "festivos",
+    "colombia",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "express": "^5.2.1",
+    "mongoose": "^7.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
